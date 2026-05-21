@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-save-with-exif"
+version = "1.0.0"
+description = "ComfyUI node to save images while copying EXIF metadata from a source image"
+license = "MIT"
+
+[project.urls]
+Repository = "https://github.com/kevinkessler/comfyui-save-with-exif"
+
+[tool.comfy]
+PublisherId = "kevinkessler"
+DisplayName = "Save Image (copy EXIF from source)"
+Icon = ""
